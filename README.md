@@ -4,11 +4,11 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://images.genius.com/a8464c038749607359b5b46bfaf73fb5.1000x1000x1.png"  />
+<p data-importer="text" align="center"></p>
 
 ###
 
-<p data-importer="text" align="center"></p>
+<img data-importer="image" align="right" height="250" src="https://images.genius.com/a8464c038749607359b5b46bfaf73fb5.1000x1000x1.png"  />
 
 ###
 
@@ -47,8 +47,8 @@
 </div>
 
 ###
-<br/>
-<div data-importer="music" align="center">
+
+<div data-importer="music" align="left">
   <a href="https://open.spotify.com/user/31y7gcy4hchwlmiigrhx3lu6w5v4">
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=31y7gcy4hchwlmiigrhx3lu6w5v4&count=3&unique=false" alt="Spotify recently played"  />
   </a>
