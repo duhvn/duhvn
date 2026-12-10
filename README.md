@@ -8,11 +8,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="250" src="https://i.pinimg.com/1200x/2a/a3/ff/2aa3ffdec2a874604e40eee7aff5d59c.jpg"  />
-
-###
-
-<div data-importer="techs" align="left">
+<div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
@@ -34,7 +30,7 @@
 
 ###
 
-<div data-importer="socials" align="left">
+<div data-importer="socials" align="center">
   <a href="https://instagram.com/dogvndemir" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
   </a>
@@ -48,7 +44,7 @@
 
 ###
 
-<div data-importer="music" align="left">
+<div data-importer="music" align="center">
   <a href="https://open.spotify.com/user/31y7gcy4hchwlmiigrhx3lu6w5v4">
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=31y7gcy4hchwlmiigrhx3lu6w5v4&count=3&unique=false" alt="Spotify recently played"  />
   </a>
