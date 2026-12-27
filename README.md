@@ -43,7 +43,9 @@
   </a>
 </div>
 
-[![Duhan — Adderal profili](https://www.adderal.online/api/card/duhan?tema=dark)](https://www.adderal.online/duhan)
+<a href="https://www.adderal.online/duhan">
+  <img src="https://www.adderal.online/api/card/duhan?tema=dark" alt="Duhan — Adderal profili" width="360" />
+</a>
 
 ###
 
