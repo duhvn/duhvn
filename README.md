@@ -43,6 +43,8 @@
   </a>
 </div>
 
+[![Duhan — Adderal profili](https://www.adderal.online/api/card/duhan?tema=dark)](https://www.adderal.online/duhan)
+
 ###
 
 <div data-importer="music" align="center">
